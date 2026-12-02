@@ -811,15 +811,18 @@ const genLabels = {
 };
 
 function escapeAnnuaire(value){ return String(value ?? "").replace(/[&<>"\']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;", "'":"&#39;"}[c])); }
+function isCaracas(r){ return String(r.gen ?? "").trim() === "IUT-RC"; }
 function render(){
   const listing = document.getElementById('listing');
   listing.innerHTML = "";
   const groups = {};
   ROWS.forEach(r => {
-    const key = (r.gen === 0 || r.gen) ? r.gen : "none";
+    const key = isCaracas(r) ? "IUT-RC" : ((r.gen === 0 || r.gen) ? r.gen : "none");
     (groups[key] = groups[key] || []).push(r);
   });
   const order = Object.keys(groups).sort((a,b) => {
+    if(a === "IUT-RC") return 1;
+    if(b === "IUT-RC") return -1;
     const x=Number(a), y=Number(b);
     if(Number.isFinite(x) && Number.isFinite(y)) return x-y;
     if(Number.isFinite(x)) return -1;
@@ -831,8 +834,9 @@ function render(){
     if(items.length === 0) return;
     const sec = document.createElement('section');
     sec.className = 'gen';
-    const title = (key === "none" || key === "?") ? "Période et génération non déterminées" : genLabels[key] || ("Génération " + key);
-    sec.innerHTML = `<div class="gen-title">${title}</div><div class="gen-sub">${items.length} personne(s)</div>`;
+    const es = document.documentElement.lang === "es";
+    const title = key === "IUT-RC" ? (es ? "Cooperantes del IUT de Caracas (IUT-RC)" : "Coopérants de l’IUT de Caracas (IUT-RC)") : (key === "none" || key === "?") ? "Période et génération non déterminées" : genLabels[key] || ("Génération " + key);
+    sec.innerHTML = `<div class="gen-title">${title}</div><div class="gen-sub">${items.length} ${key === "IUT-RC" && es ? "persona(s)" : "personne(s)"}</div>`;
     items.forEach(r => {
       const card = document.createElement('div');
       card.className = 'card';
@@ -848,11 +852,14 @@ function render(){
   });
 }
 
+window.addEventListener("iut:languagechange", () => { if(annuaireReady) render(); });
+
 function renderStats(){
-  const nbGen = new Set(ROWS.map(r => r.gen).filter(g => g === 0 || g)).size;
-  const complets = ROWS.filter(r => r.nom && !r.nom.includes('??') && r.discipline && r.discipline !== 'À confirmer').length;
+  const cumana = ROWS.filter(r => !isCaracas(r));
+  const nbGen = new Set(cumana.map(r => r.gen).filter(g => g === 0 || g)).size;
+  const complets = cumana.filter(r => r.nom && !r.nom.includes('??') && r.discipline && r.discipline !== 'À confirmer').length;
   document.getElementById('stats').innerHTML = `
-    <div class="stat"><div class="n">${ROWS.length}</div><div class="l">personnes recensées</div></div>
+    <div class="stat"><div class="n">${cumana.length}</div><div class="l">personnes recensées</div></div>
     <div class="stat"><div class="n">${nbGen}</div><div class="l">générations / promotions</div></div>
     <div class="stat"><div class="n">${complets}</div><div class="l">fiches complètes</div></div>
   `;
@@ -1021,7 +1028,7 @@ document.getElementById('copyBtn').addEventListener('click', async () => {
  const pending=data.aPositionner;
  if(!entries.length||!Number.isInteger(pending)||pending<0||
     entries.some(([g,n])=>!/^\d{1,2}$/.test(g)||!Number.isInteger(n)||n<0)||
-    entries.reduce((sum,[,n])=>sum+n,0)+pending!==encrypted.count) return;
+    entries.reduce((sum,[,n])=>sum+n,0)+pending!==(encrypted.countCumana ?? encrypted.count)) return;
  const maximum=Math.max(1,...entries.map(([,n])=>n));
  chart.style.gridTemplateColumns=`repeat(${entries.length},minmax(0,1fr))`;
  entries.forEach(([generation,count])=>{
@@ -1042,7 +1049,7 @@ document.getElementById('copyBtn').addEventListener('click', async () => {
 // Compteurs de l'état actuel du projet.
 (function updateProjectCounts(){
   const values = {
-    countCooperants: window.IUT_ENCRYPTED ? window.IUT_ENCRYPTED.count : "—",
+    countCooperants: window.IUT_ENCRYPTED ? (window.IUT_ENCRYPTED.countCumana ?? window.IUT_ENCRYPTED.count) : "—",
     countTestimonies: (window.TEMOIGNAGES || []).length,
     countPhotos: (window.PHOTOS || []).length
   };
