@@ -2,6 +2,13 @@
 
 window.TEMOIGNAGES = [
   {
+  "datePublication": "2026-12-06",
+  "titre": "De Caracas à Cumaná : aux origines des IUT vénézuéliens",
+  "auteur": "Document historique — présentation avec l’aide de l’IA",
+  "apercu": "L’IUT de la Région capitale, premier IUT vénézuélien, et les liens historiques et pédagogiques entre Caracas et Cumaná.",
+  "fichier": "temoignages/temoignage-histoire-iut-rc.html"
+},
+  {
     datePublication: "2026-11-19",
     titre: "Former la relève : une autre dimension de la coopération française à l’IUT de Cumaná",
     auteur: "Philippe Vogt-Schilb — souvenirs et réflexion",
@@ -72,6 +79,12 @@ window.TEMOIGNAGES = [
 (() => {
   const originaux = window.TEMOIGNAGES.map(item => ({...item}));
   const versionsEspagnoles = {
+  "temoignages/temoignage-histoire-iut-rc.html": {
+  "titre": "De Caracas a Cumaná: los orígenes de los IUT venezolanos",
+  "auteur": "Documento histórico — presentación con ayuda de la IA",
+  "apercu": "El IUT de la Región Capital, primer IUT venezolano, y los vínculos históricos y pedagógicos entre Caracas y Cumaná.",
+  "fichier": "/temoignages/temoignage-histoire-iut-rc-es.html"
+},
   "temoignages/temoignage-releve.html": {
     "titre": "Formar a quienes tomarían el relevo: otra dimensión de la cooperación francesa en el IUT de Cumaná",
     "auteur": "Philippe Vogt-Schilb — recuerdos y reflexiones",
