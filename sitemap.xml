@@ -1,9 +1,23 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://iut-cumana.fr/</loc>
-  </url>
-  <url>
-    <loc>https://iut-cumana.fr/es/</loc>
-  </url>
+  <url><loc>https://iut-cumana.fr/</loc></url>
+  <url><loc>https://iut-cumana.fr/es/</loc></url>
+  <url><loc>https://iut-cumana.fr/temoignages/temoignage-histoire-iut-rc.html</loc></url>
+  <url><loc>https://iut-cumana.fr/temoignages/temoignage-releve.html</loc></url>
+  <url><loc>https://iut-cumana.fr/temoignages/temoignage-cumana-araya.html</loc></url>
+  <url><loc>https://iut-cumana.fr/temoignages/presentation-federico-rivero.html</loc></url>
+  <url><loc>https://iut-cumana.fr/temoignages/temoignage-contexte.html</loc></url>
+  <url><loc>https://iut-cumana.fr/temoignages/temoignage-vsna.html</loc></url>
+  <url><loc>https://iut-cumana.fr/temoignages/temoignage-origines-iut.html</loc></url>
+  <url><loc>https://iut-cumana.fr/temoignages/presentation-iut-venezuela.html</loc></url>
+  <url><loc>https://iut-cumana.fr/temoignages/temoignage-pvs.html</loc></url>
+  <url><loc>https://iut-cumana.fr/temoignages/temoignage-histoire-iut-rc-es.html</loc></url>
+  <url><loc>https://iut-cumana.fr/temoignages/temoignage-releve-es.html</loc></url>
+  <url><loc>https://iut-cumana.fr/temoignages/temoignage-cumana-araya-es.html</loc></url>
+  <url><loc>https://iut-cumana.fr/temoignages/presentation-federico-rivero-es.html</loc></url>
+  <url><loc>https://iut-cumana.fr/temoignages/temoignage-contexte-es.html</loc></url>
+  <url><loc>https://iut-cumana.fr/temoignages/temoignage-vsna-es.html</loc></url>
+  <url><loc>https://iut-cumana.fr/temoignages/temoignage-origines-iut-es.html</loc></url>
+  <url><loc>https://iut-cumana.fr/temoignages/presentation-iut-venezuela-es.html</loc></url>
+  <url><loc>https://iut-cumana.fr/temoignages/temoignage-pvs-es.html</loc></url>
 </urlset>

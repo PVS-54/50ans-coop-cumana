@@ -171,7 +171,11 @@ window.TEMOIGNAGES = [
           full.replaceChildren(sanitizeTestimony(item.contenu || ''));
         }
 
-        if (titre) titre.textContent = item.titre;
+        if (titre) {
+          const lien = titre.querySelector('a');
+          if (lien) { lien.textContent = item.titre; lien.href = '/' + item.fichier.replace(/^\/+/, ''); }
+          else titre.textContent = item.titre;
+        }
         if (apercu) apercu.textContent = item.apercu;
 
         if (meta) {

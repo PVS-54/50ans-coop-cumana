@@ -599,7 +599,9 @@ header.hero::after{
       <h2 data-i18n="texte_49">Témoignages</h2>
       <p data-i18n="texte_50">Les témoignages publiés sont présentés du plus récent au plus ancien.</p>
 
-      <div id="testimonyList"></div>
+      <div id="testimonyList">
+<!-- SEO_TESTIMONY_LINKS -->
+</div>
     </div>
 
     <section class="testimony-section">
@@ -1240,9 +1242,14 @@ function formatFrenchDate(iso){
 }
 const testimonyList=document.getElementById('testimonyList');
 if(testimonyList){
+  if ((window.TEMOIGNAGES||[]).length) testimonyList.replaceChildren();
   [...(window.TEMOIGNAGES||[])].sort((a,b)=>String(b.datePublication||'').localeCompare(String(a.datePublication||''))).forEach(item=>{
     const article=document.createElement('article'); article.className='testimony-card';
-    const h=document.createElement('h3'); h.textContent=item.titre||'Témoignage';
+    const h=document.createElement('h3');
+    const titleLink=document.createElement('a'); titleLink.textContent=item.titre||'Témoignage';
+    titleLink.style.color='inherit'; titleLink.style.textDecoration='none';
+    const titleURL=safeLocalURL(item.fichier);
+    if(titleURL){titleLink.href=titleURL; h.appendChild(titleLink);} else h.textContent=titleLink.textContent;
     const meta=document.createElement('div'); meta.className='testimony-meta'; meta.textContent=`${item.auteur||'Témoignage anonyme'} · Publié le ${formatFrenchDate(item.datePublication)}`;
     const prev=document.createElement('p'); prev.className='testimony-preview'; prev.textContent=item.apercu||'';
     const details=document.createElement('details'), summary=document.createElement('summary'), full=document.createElement('div');
@@ -1258,6 +1265,8 @@ if(testimonyList){
       else frame.src=safeFile;
       frame.addEventListener('load',()=>{
         try{
+          const standaloneHeader=frame.contentDocument.getElementById('standalone-testimony-header');
+          if(standaloneHeader) standaloneHeader.hidden=true;
           const resize=()=>{ frame.style.height=Math.max(180,frame.contentDocument.documentElement.scrollHeight)+'px'; };
           resize();
           if('ResizeObserver' in window) new ResizeObserver(resize).observe(frame.contentDocument.body);

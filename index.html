@@ -602,7 +602,9 @@ header.hero::after{
       <h2 data-i18n="texte_49">Témoignages</h2>
       <p data-i18n="texte_50">Les témoignages publiés sont présentés du plus récent au plus ancien.</p>
 
-      <div id="testimonyList"></div>
+      <div id="testimonyList">
+<ul><li><a href="/temoignages/presentation-federico-rivero.html">Federico Rivero Palacio et la création des IUT du Venezuela</a></li><li><a href="/temoignages/presentation-iut-venezuela.html">Les Instituts Universitaires de Technologie au Venezuela</a></li><li><a href="/temoignages/temoignage-contexte.html">Venezuela, années 1970 : les promesses et les contradictions de l’abondance</a></li><li><a href="/temoignages/temoignage-cumana-araya.html">Cumaná et Araya : une histoire entre mer, sel et rencontres</a></li><li><a href="/temoignages/temoignage-histoire-iut-rc.html">De Caracas à Cumaná : aux origines des IUT vénézuéliens</a></li><li><a href="/temoignages/temoignage-origines-iut.html">Aux origines des IUT vénézuéliens et de la coopération française</a></li><li><a href="/temoignages/temoignage-pvs.html">Mes années à Cumaná</a></li><li><a href="/temoignages/temoignage-releve.html">Former la relève : une autre dimension de la coopération française à l’IUT de Cumaná</a></li><li><a href="/temoignages/temoignage-vsna.html">Qui étaient les VSNA ?</a></li></ul>
+</div>
     </div>
 
     <section class="testimony-section">
@@ -1243,9 +1245,14 @@ function formatFrenchDate(iso){
 }
 const testimonyList=document.getElementById('testimonyList');
 if(testimonyList){
+  if ((window.TEMOIGNAGES||[]).length) testimonyList.replaceChildren();
   [...(window.TEMOIGNAGES||[])].sort((a,b)=>String(b.datePublication||'').localeCompare(String(a.datePublication||''))).forEach(item=>{
     const article=document.createElement('article'); article.className='testimony-card';
-    const h=document.createElement('h3'); h.textContent=item.titre||'Témoignage';
+    const h=document.createElement('h3');
+    const titleLink=document.createElement('a'); titleLink.textContent=item.titre||'Témoignage';
+    titleLink.style.color='inherit'; titleLink.style.textDecoration='none';
+    const titleURL=safeLocalURL(item.fichier);
+    if(titleURL){titleLink.href=titleURL; h.appendChild(titleLink);} else h.textContent=titleLink.textContent;
     const meta=document.createElement('div'); meta.className='testimony-meta'; meta.textContent=`${item.auteur||'Témoignage anonyme'} · Publié le ${formatFrenchDate(item.datePublication)}`;
     const prev=document.createElement('p'); prev.className='testimony-preview'; prev.textContent=item.apercu||'';
     const details=document.createElement('details'), summary=document.createElement('summary'), full=document.createElement('div');
@@ -1261,6 +1268,8 @@ if(testimonyList){
       else frame.src=safeFile;
       frame.addEventListener('load',()=>{
         try{
+          const standaloneHeader=frame.contentDocument.getElementById('standalone-testimony-header');
+          if(standaloneHeader) standaloneHeader.hidden=true;
           const resize=()=>{ frame.style.height=Math.max(180,frame.contentDocument.documentElement.scrollHeight)+'px'; };
           resize();
           if('ResizeObserver' in window) new ResizeObserver(resize).observe(frame.contentDocument.body);
