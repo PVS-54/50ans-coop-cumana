@@ -97,6 +97,14 @@ window.PHOTOS = [
   fournisseur:"PVS"
   },
   {
+  fichier:"photos/Carnet_estudiante.jpg", categorie:"social",
+  legende:"",
+  periode:"1979",
+  personnes:"Rita Hoyos Posada",
+  commentaires:"",
+  fournisseur:"RHP"
+  },
+  {
   fichier:"photos/Fiesta_nacional.jpg", categorie:"cumana",
   legende:"Fiesta Nacional",
   periode:"1977/1978",
@@ -215,6 +223,30 @@ window.PHOTOS = [
   personnes:"",
   commentaires:"Photo restaurée par IA",
   fournisseur:"Ph. Bouillin"
+  },
+  {
+  fichier:"photos/Labo_Planta.jpg", categorie:"iut",
+  legende:"",
+  periode:"1979",
+  personnes:"",
+  commentaires:"",
+  fournisseur:"RHP"
+  },
+  {
+  fichier:"photos/Planta_2.jpg", categorie:"iut",
+  legende:"",
+  periode:"1979",
+  personnes:"",
+  commentaires:"",
+  fournisseur:"RHP"
+  },
+  {
+  fichier:"photos/Planta_3.jpg", categorie:"iut",
+  legende:"",
+  periode:"1979",
+  personnes:"",
+  commentaires:"",
+  fournisseur:"RHP"
   },
   {
   fichier:"photos/Labo_Biologia_Grimaldi.jpg", categorie:"iut",
