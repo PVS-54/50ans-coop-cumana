@@ -80,6 +80,14 @@ window.PHOTOS = [
   commentaires:"Challenge en cours : identifier le dernier joueur inconnu...",
   fournisseur:"Ernesto Madrid Rivas"
   },
+ {
+  fichier:"photos/Diploma_Navia.jpg", categorie:"social",
+  legende:"Le diplôme",
+  periode:"1977-1979",
+  personnes:"",
+  commentaires:"Je partage fièrement mon diplôme en exprimant toute ma reconnaissance aux équipes de l'IUT. Je suis heureuse d'avoir fait partie de cette aventure.",
+  fournisseur:"Sofia M.V. Navia A."
+  },    
   {
   fichier:"photos/Agradecimiento.png", categorie:"social",
   legende:"Agradecimiento",
