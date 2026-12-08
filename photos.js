@@ -225,7 +225,7 @@ window.PHOTOS = [
   fournisseur:"Ph. Bouillin"
   },
   {
-  fichier:"photos/Labo_Planta.jpg", categorie:"iut",
+  fichier:"photos/Labo_Planta_1.jpg", categorie:"iut",
   legende:"",
   periode:"1979",
   personnes:"",
