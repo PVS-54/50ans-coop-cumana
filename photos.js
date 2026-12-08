@@ -71,12 +71,13 @@ window.PHOTOS = [
   {nom:"Christian Maurice", x:67.2, y:43, largeur:7, hauteur:13},
   {nom:"Jean Louis Varon", x:77.2, y:43.5, largeur:6.5, hauteur:13},
   {nom:"André Krafft", x:84.5, y:42.5, largeur:7.5, hauteur:14},
-  {nom:"Yannick Salmon", x:58, y:14, largeur:9, hauteur:16}
+  {nom:"Yannick Salmon", x:58, y:14, largeur:9, hauteur:16},
+  {nom:"Christian Landry", x:24.5, y:17, largeur:6, hauteur:12}
   ],
   legende:"L'équipe de foot",
   periode:"1978",
   personnes:"Ils sont nombreux",
-  commentaires:"Challenge en cours : identifier les deux inconnus...",
+  commentaires:"Challenge en cours : identifier le dernier joueur inconnu...",
   fournisseur:"Ernesto Madrid Rivas"
   },
   {
