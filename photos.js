@@ -614,7 +614,6 @@ window.PHOTOS = [
   { fichier:"photos/IUT-RC_02.jpg", categorie:"caracas", legende:"IUT-RC_02", fournisseur:"Page Facebook I.U.T. rc" },
   { fichier:"photos/IUT-RC_03.jpg", categorie:"caracas", legende:"IUT-RC_03", fournisseur:"Page Facebook I.U.T. rc" },
   { fichier:"photos/IUT-RC_04.jpg", categorie:"caracas", legende:"IUT-RC_04", fournisseur:"Page Facebook I.U.T. rc" },
-  { fichier:"photos/IUT-RC_05.jpg", categorie:"caracas", legende:"IUT-RC_05", fournisseur:"Page Facebook I.U.T. rc" },
   { fichier:"photos/IUT-RC_06.jpg", categorie:"caracas", legende:"IUT-RC_06", fournisseur:"Page Facebook I.U.T. rc" },
   { fichier:"photos/IUT-RC_07.jpg", categorie:"caracas", legende:"IUT-RC_07", fournisseur:"Page Facebook I.U.T. rc" },
   { fichier:"photos/IUT-RC_08.jpg", categorie:"caracas", legende:"IUT-RC_08", fournisseur:"Page Facebook I.U.T. rc" },
