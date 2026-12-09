@@ -34,7 +34,7 @@ window.PHOTOS = [
 {fichier:"photos/UPTOS_2.jpg",categorie:"iut",legende:"UPTOS_2",periode:"",personnes:"",commentaires:"",fournisseur:"UPTOS"},
 {fichier:"photos/Logo-IUT-Cumana.png",categorie:"iut",legende:"Un logo historique !",periode:"Depuis 1973 ?",personnes:"",commentaires:"",fournisseur:""},
 {fichier:"photos/GJ_Arraya_01.jpg",categorie:"cumana",legende:"La chalana Caracas",periode:"1980",personnes:"",commentaires:"",fournisseur:"Georges Joulaud"},
-{fichier:"photos/GJ_paria_01.jpg",categorie:"cumana",legende:"Cuidado !",periode:"1980",personnes:"",commentaires:"En la peninsula de Paria",fournisseur:"Georges Joulaud"},
+{fichier:"photos/GJ_Paria_01.jpg",categorie:"cumana",legende:"Cuidado !",periode:"1980",personnes:"",commentaires:"En la peninsula de Paria",fournisseur:"Georges Joulaud"},
 {fichier:"photos/GJ_Cumana_01.jpg",categorie:"cumana",legende:"Plaza El Indio",periode:"1980",personnes:"",commentaires:"Plaza El Indio",fournisseur:"Georges Joulaud"},
 {fichier:"photos/GJ_Cumana_02.jpg",categorie:"cumana",legende:"Pescaderia",periode:"1980",personnes:"",commentaires:"",fournisseur:"Georges Joulaud"},
 {fichier:"photos/GJ_Cumana_03.jpg",categorie:"cumana",legende:"Barrio Sucre",periode:"1980",personnes:"",commentaires:"",fournisseur:"Georges Joulaud"},
@@ -103,5 +103,5 @@ window.PHOTOS = [
 {fichier:"photos/IUT-RC_09.jpg",categorie:"caracas",legende:"IUT-RC_09",periode:"années 70 / 80",personnes:"",commentaires:"",fournisseur:"Page Facebook I.U.T. rc"},
 {fichier:"photos/IUT-RC_10.jpg",categorie:"caracas",legende:"IUT-RC_10",periode:"années 70 / 80",personnes:"",commentaires:"",fournisseur:"Page Facebook I.U.T. rc"},
 {fichier:"photos/IUT-RC_11.jpg",categorie:"caracas",legende:"IUT-RC_11",periode:"années 70 / 80",personnes:"",commentaires:"",fournisseur:"Page Facebook I.U.T. rc"},
-{fichier:"photos/GJ_Caracas_01.jpg",categorie:"caracas",legende:"IUT-RC_11",periode:"1980",personnes:"",commentaires:"",fournisseur:"Georges Joulaud"},
+{fichier:"photos/GJ_Caracas_01.jpg",categorie:"caracas",legende:"La capital : Caracas",periode:"1980",personnes:"",commentaires:"",fournisseur:"Georges Joulaud"},
 ];
