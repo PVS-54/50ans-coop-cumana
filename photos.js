@@ -76,7 +76,7 @@ window.PHOTOS = [
 {fichier:"photos/San Luis.jpg",categorie:"cumana",legende:"Playa San Luis",periode:"",personnes:"",commentaires:"Photo prise environ 25 ans plus tard...",fournisseur:"PVS"},
 {fichier:"photos/GJ_Llanos_01.jpg",categorie:"loin",legende:"Lleno, por favor !",periode:"1980",personnes:"",commentaires:"",fournisseur:"Georges Joulaud"},
 {fichier:"photos/GJ_Llanos_02.jpg",categorie:"loin",legende:"Repostando",periode:"1980",personnes:"",commentaires:"",fournisseur:"Georges Joulaud"},
-{fichier:"photos/GJ_Llanos_03.jpg",categorie:"loin",legende:"Repostando",periode:"1980",personnes:"",commentaires:"",fournisseur:"Georges Joulaud"},
+{fichier:"photos/GJ_Llanos_03.jpg",categorie:"loin",legende:"El ganado",periode:"1980",personnes:"",commentaires:"",fournisseur:"Georges Joulaud"},
 {fichier:"photos/GJ_LosAndes_01.jpg",categorie:"loin",legende:"Piñas",periode:"1980",personnes:"",commentaires:"",fournisseur:"Georges Joulaud"},
 {fichier:"photos/GJ_LosAndes_02.jpg",categorie:"loin",legende:"Pozo de petroleo",periode:"1980",personnes:"",commentaires:"",fournisseur:"Georges Joulaud"},
 {fichier:"photos/GJ_LosAndes_03.jpg",categorie:"loin",legende:"Los Andes",periode:"1980",personnes:"",commentaires:"",fournisseur:"Georges Joulaud"},
