@@ -1259,7 +1259,9 @@ if(testimonyList){
       frame.className='testimony-external';
       frame.title=item.titre||'Témoignage';
       frame.loading='lazy';
-      frame.setAttribute('sandbox','allow-same-origin allow-popups allow-popups-to-escape-sandbox');
+      const isVideoVignaud=String(item.fichier||'').includes('temoignage-vignaud');
+      frame.setAttribute('sandbox','allow-same-origin allow-popups allow-popups-to-escape-sandbox'+(isVideoVignaud?' allow-scripts':' '));
+      if(isVideoVignaud){frame.setAttribute('allow','fullscreen; encrypted-media; picture-in-picture');frame.setAttribute('allowfullscreen','');}
       const safeFile = safeLocalURL(item.fichier);
       if (!safeFile) { full.textContent = 'Adresse du document invalide.'; }
       else frame.src=safeFile;
@@ -1280,7 +1282,7 @@ if(testimonyList){
     {
       const isCumanaAraya=String(item.fichier||'').toLowerCase().includes('temoignage-cumana-araya');
       const isHistoireIutRc=String(item.fichier||'').toLowerCase().includes('temoignage-histoire-iut-rc');
-      const testimonyKey=isHistoireIutRc?'temoignage-histoire-iut-rc':isCumanaAraya?'temoignage-cumana-araya':
+      const testimonyKey=String(item.fichier||'').includes('temoignage-vignaud')?'temoignage-vignaud':isHistoireIutRc?'temoignage-histoire-iut-rc':isCumanaAraya?'temoignage-cumana-araya':
         'temoignage-'+(item.fichier?String(item.fichier).replace(/^\/+/, ''):
         String(item.datePublication||'')+'-'+String(item.titre||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,''));
       const panel=document.createElement('section');panel.className='fc-test-panel';

@@ -1,6 +1,7 @@
 // Témoignages validés. Le site les trie automatiquement du plus récent au plus ancien.
 
 window.TEMOIGNAGES = [
+  {"datePublication": "2026-12-16", "titre": "Venezuela : un pays riche, un peuple pauvre", "auteur": "Patrice Vignaud — témoignage audiovisuel (2024)", "apercu": "Un regard rétrospectif sur les richesses du Venezuela, ses contrastes sociaux et la création des IUT dans les années 1970.", "fichier": "temoignages/temoignage-vignaud.html"},
   {
   "datePublication": "2026-12-06",
   "titre": "De Caracas à Cumaná : aux origines des IUT vénézuéliens",
@@ -79,6 +80,7 @@ window.TEMOIGNAGES = [
 (() => {
   const originaux = window.TEMOIGNAGES.map(item => ({...item}));
   const versionsEspagnoles = {
+  "temoignages/temoignage-vignaud.html": {"titre": "Venezuela: un país rico, un pueblo pobre", "auteur": "Patrice Vignaud — testimonio audiovisual (2024)", "apercu": "Una mirada retrospectiva a las riquezas de Venezuela, sus contrastes sociales y la creación de los IUT en los años setenta.", "fichier": "/temoignages/temoignage-vignaud-es.html"},
   "temoignages/temoignage-histoire-iut-rc.html": {
   "titre": "De Caracas a Cumaná: los orígenes de los IUT venezolanos",
   "auteur": "Documento histórico — presentación con ayuda de la IA",
