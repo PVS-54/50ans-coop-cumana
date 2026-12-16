@@ -812,7 +812,7 @@ function render(){
       card.className = 'card';
       card.innerHTML = `
         <div class="name">${escapeAnnuaire(r.nom)}<br><span class="prenom">${escapeAnnuaire(r.prenom||'')}</span></div>
-        <div class="meta">${escapeAnnuaire(r.discipline || '—')}${r.dept && r.dept !== r.discipline ? ' · ' + escapeAnnuaire(r.dept) : ''}<br>
+        <div class="meta">${es ? 'Disciplina' : 'Discipline'} : ${escapeAnnuaire(r.discipline || '—')}${r.dept ? ' · ' + (es ? 'Dpto.' : 'Dépt.') + ' : ' + escapeAnnuaire(r.dept) : ''}<br>
           <span class="source-tag">Source : ${escapeAnnuaire(r.source || '—')}</span></div>
         <div class="period">${escapeAnnuaire(r.periode || '—')}</div>
       `;
