@@ -46,7 +46,7 @@ window.PHOTOS = [
 {fichier:"photos/GJ_Cumana_06.jpg",categorie:"cumana",legende:"Venta de frutas",periode:"1980",personnes:"",commentaires:"",fournisseur:"Georges Joulaud"},
 {fichier:"photos/GJ_Cumana_07.jpg",categorie:"cumana",legende:"Parada Por Puesto",periode:"1980",personnes:"",commentaires:"",fournisseur:"Georges Joulaud"},
 {fichier:"photos/GJ_Cumana_08.jpg",categorie:"cumana",legende:"Colegialas",periode:"1980",personnes:"",commentaires:"",fournisseur:"Georges Joulaud"},
-{fichier:"photos/Fiesta_nacional.jpg",categorie:"cumana",legende:"",periode:"1977/1979",personnes:"",commentaires:"Les trois ordres sur la tribune",fournisseur:"Ph. Bouillin"},
+{fichier:"photos/Fiesta_nacional.jpg",categorie:"cumana",legende:"Fiesta nacional",periode:"1977/1979",personnes:"",commentaires:"Les trois ordres sur la tribune",fournisseur:"Ph. Bouillin"},
 {fichier:"photos/Carnaval_Carupano.jpg",categorie:"cumana",legende:"Carnaval en Carupano",periode:"1977/1978",personnes:"Ph. Bouillin",commentaires:"",fournisseur:"Ph. Bouillin"},
 {fichier:"photos/Calle_Marino.jpg",categorie:"cumana",legende:"La calle Mariño",periode:"1977/1978",personnes:"",commentaires:"rue commerçante du centre ville",fournisseur:"Ph. Bouillin"},
 {fichier:"photos/Libreria Cervantes.jpg",categorie:"cumana",legende:"La librairie Cervantes",periode:"1988",personnes:"",commentaires:"Point de passage obligé...",fournisseur:"https://www.facebook.com/Memoriadecumana/photos"},
