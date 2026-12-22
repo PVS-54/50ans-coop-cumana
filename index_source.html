@@ -1282,7 +1282,7 @@ if(testimonyList){
     {
       const isCumanaAraya=String(item.fichier||'').toLowerCase().includes('temoignage-cumana-araya');
       const isHistoireIutRc=String(item.fichier||'').toLowerCase().includes('temoignage-histoire-iut-rc');
-      const testimonyKey=String(item.fichier||'').includes('temoignage-vignaud')?'temoignage-vignaud':isHistoireIutRc?'temoignage-histoire-iut-rc':isCumanaAraya?'temoignage-cumana-araya':
+      const testimonyKey=String(item.fichier||'').includes('temoignage-bonnet')?'temoignage-bonnet':String(item.fichier||'').includes('temoignage-vignaud')?'temoignage-vignaud':isHistoireIutRc?'temoignage-histoire-iut-rc':isCumanaAraya?'temoignage-cumana-araya':
         'temoignage-'+(item.fichier?String(item.fichier).replace(/^\/+/, ''):
         String(item.datePublication||'')+'-'+String(item.titre||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,''));
       const panel=document.createElement('section');panel.className='fc-test-panel';
